@@ -92,7 +92,3 @@ python run_pipeline.py \
 - The centralized critic operates on the inferred latent state and joint action.
 - The current release provides the Hopper-random configuration.
 - Additional environments and dataset settings used in the paper will be released later.
-
-## Citation
-
-The manuscript is currently under double-blind review at ICLR 2027. Citation information will be added after deanonymization.
