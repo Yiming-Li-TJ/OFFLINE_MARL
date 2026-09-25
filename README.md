@@ -140,26 +140,6 @@ ray_mopo/
 
 Generated checkpoints, datasets, logs, and experiment outputs are excluded from Git by `.gitignore`.
 
-## Paper experiments
-
-The manuscript evaluates partially observable multi-agent variants of Hopper, HalfCheetah, and Walker2d using four D4RL dataset types. Reported values are normalized average returns (mean +/- standard deviation over five random seeds, with ten evaluation episodes per final policy).
-
-| Task | Dataset | Proposed method |
-| --- | --- | ---: |
-| Hopper | expert | 29.16 +/- 4.48 |
-| Hopper | full-replay | **34.72 +/- 4.66** |
-| Hopper | medium | **28.63 +/- 3.01** |
-| Hopper | random | **31.16 +/- 0.66** |
-| HalfCheetah | expert | **19.80 +/- 2.34** |
-| HalfCheetah | full-replay | 43.32 +/- 3.51 |
-| HalfCheetah | medium | 46.09 +/- 3.40 |
-| HalfCheetah | random | **24.38 +/- 0.31** |
-| Walker2d | expert | 85.35 +/- 11.44 |
-| Walker2d | full-replay | **63.57 +/- 11.93** |
-| Walker2d | medium | **29.62 +/- 6.02** |
-| Walker2d | random | **2.22 +/- 0.77** |
-
-Bold values denote the best result among the baselines reported in the paper (BC, OMAR, and MOMA-PPO) and the proposed method. The proposed method ranks first in eight of the twelve settings and second in the remaining four. The paper also reports that MPIL-guided refinement improves world-model prediction error and downstream policy returns under the same offline-data budget.
 
 ## Reproducibility notes
 
