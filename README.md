@@ -1,7 +1,5 @@
 # Bayesian Offline Multi-Agent Reinforcement Learning under Partial Observability
 
-Official implementation of **Bayesian Offline Multi-Agent Reinforcement Learning under Partial Observability**, currently under double-blind review at ICLR 2027.
-
 This project studies fully offline cooperative multi-agent reinforcement learning when the true global state is unavailable in the offline dataset. The proposed framework infers a latent global state from decentralized observation-action histories, learns a Bayesian world model, refines the model using Multi-Agent Posterior Information Loss (MPIL), and optimizes decentralized policies with a centralized latent-state critic.
 
 ## Framework
